@@ -17,6 +17,7 @@
 <nav id="navbar">
   <a href="#hero" class="nav-logo">AA<span>.</span></a>
   <ul class="nav-links">
+    <li><a href="#hero">Home</a></li>
     <li><a href="#about">About</a></li>
     <li><a href="#skills">Skills</a></li>
     <li><a href="#experience">Experience</a></li>
@@ -31,6 +32,7 @@
 </nav>
 
 <div class="mobile-menu" id="mobileMenu">
+  <a href="#hero" onclick="closeMobile()">Home</a>
   <a href="#about" onclick="closeMobile()">About</a>
   <a href="#skills" onclick="closeMobile()">Skills</a>
   <a href="#experience" onclick="closeMobile()">Experience</a>
@@ -63,8 +65,7 @@
     <div class="hero-photo-col">
       <div class="hero-avatar-wrap">
         <div class="hero-avatar">
-          <img src="profile.jpg" alt="Ammar Ali" onload="this.classList.add('loaded')" onerror="this.style.display='none'">
-          <span class="avatar-fallback">AA</span>
+          <img src="images/Ammar Ali.jpeg" alt="Ammar Ali" onload="this.classList.add('loaded')" onerror="this.style.display='none'">
         </div>
       </div>
     </div>
@@ -336,7 +337,20 @@
     <a href="cv.pdf" download="Ammar_Ali_CV.pdf" class="contact-link">
       <span class="contact-icon">📄</span> Download CV
     </a>
-  </div>
+  </div></section>
+
+  <!-- From --> 
+
+<section class="form-container">
+  <form class="form">
+  <h1>Let's Work together</h1>
+    <div class="flex-column">
+      <textarea name="comment" id="comment" placeholder="Hello Ammar! I'm looking for an AI & Machine Learning expert. Can we work together?" required></textarea>
+    </div>
+    
+    <button class="button-submit">Submit</button>
+
+</form>
 </section>
 
 <footer>
